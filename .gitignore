@@ -1,0 +1,23 @@
+# Archivos de Jupyter
+.ipynb_checkpoints/
+
+# Entornos virtuales
+venv/
+.env/
+__pycache__/
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de VSCode
+.vscode/
+
+# Archivos de datos grandes (opcional)
+*.csv
+*.xlsx
